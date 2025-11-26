@@ -1,0 +1,2 @@
+export ISU_FASTMODEL=1
+export LD_LIBRARY_PATH=$HPCC_PATH/lib

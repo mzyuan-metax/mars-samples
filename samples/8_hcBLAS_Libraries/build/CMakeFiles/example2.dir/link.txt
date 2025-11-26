@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/example2.dir/example2.cpp.o -o example2   -L/opt/hpcc/lib  -Wl,-rpath,/opt/hpcc/lib -lhcblas -lhcruntime 

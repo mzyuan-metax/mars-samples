@@ -1,0 +1,4 @@
+/root/mzy-test/mars-samples/samples/8_hcBLAS_Libraries/build/CMakeFiles/example1.dir
+/root/mzy-test/mars-samples/samples/8_hcBLAS_Libraries/build/CMakeFiles/example2.dir
+/root/mzy-test/mars-samples/samples/8_hcBLAS_Libraries/build/CMakeFiles/edit_cache.dir
+/root/mzy-test/mars-samples/samples/8_hcBLAS_Libraries/build/CMakeFiles/rebuild_cache.dir
